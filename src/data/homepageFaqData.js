@@ -28,7 +28,7 @@ const homepageFaqData = [
   {
     question: 'What about data privacy?',
     answer:
-      'Organization data is used only to run your searches and improve recommendations for that profile. Engrant does not share your client information with other users or use it to train models for competitors. Processing runs on Engrant\'s own infrastructure; see the Privacy Policy for GDPR details including data retention and deletion requests.',
+      'Organization data is used only to run your searches and improve recommendations for that profile. Engrant does not share your client information with other users or use it to train models for competitors. Product features such as grant evaluation use third-party LLM APIs; see the Privacy Policy for GDPR details including data retention and deletion requests.',
   },
   {
     question: 'What if I only need one grant?',

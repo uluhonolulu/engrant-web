@@ -4,6 +4,12 @@ import { OgTwitterMeta } from '../../utils/seoMeta';
 
 const DOCS_ITEMS = [
   {
+    title: 'Engrant MCP connector',
+    description:
+      'Connect Claude and other MCP hosts to Engrant to research your organization, run grant searches, and manage your pipeline from chat.',
+    href: '/docs/mcp',
+  },
+  {
     title: 'How to Find Grants for Your Nonprofit — Without Weeks of Googling',
     description:
       'Learn how to go from a simple funding need to a ranked list of matching grants in minutes, with fit ratings, deadlines, and funder details.',
