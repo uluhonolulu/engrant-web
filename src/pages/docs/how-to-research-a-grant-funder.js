@@ -199,6 +199,23 @@ const HowToResearchGrantFunderPage = () => {
         </p>
       </section>
 
+      <section className="bg-white border border-neutral-200 rounded-2xl p-7 sm:p-10 mb-10">
+        <h2 className="text-3xl font-bold text-neutral-700 mb-5">Free UK sources for funder research</h2>
+        <p className="text-neutral-700 leading-relaxed mb-4">
+          If you are researching a UK trust, two free public sources are worth using alongside any paid tool:
+        </p>
+        <ul className="space-y-2 text-neutral-700 leading-relaxed list-disc list-inside">
+          <li>
+            <a href="/docs/how-to-find-grant-making-trusts-charity-commission" className="text-primary-700 hover:text-primary-800 underline">Charity Commission register</a>
+            {' '}— find and vet grant-making charities in England and Wales
+          </li>
+          <li>
+            <a href="/docs/how-to-use-360giving-grantnav" className="text-primary-700 hover:text-primary-800 underline">360Giving GrantNav</a>
+            {' '}— see grants a funder has already published
+          </li>
+        </ul>
+      </section>
+
       <section className="bg-white border border-neutral-200 rounded-2xl p-7 sm:p-10 mb-10" id="faq">
         <h2 className="text-3xl font-bold text-neutral-700 mb-6">Frequently asked questions</h2>
         <div className="space-y-5">

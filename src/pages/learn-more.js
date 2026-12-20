@@ -115,6 +115,21 @@ const ComparisonPagesSection = () => {
       title: "GrantStation Alternative",
       url: "/compare/grantstation",
       description: "Compare Engrant vs GrantStation. See how AI-powered discovery with fit scores compares to manual database searching with ~9,000 funders."
+    },
+    {
+      title: "Funds Online alternatives",
+      url: "/compare/funds-online-alternatives",
+      description: "DSC has closed. See what Funds Online covered, what to do if you subscribe, and which UK tools fit trusts, companies, government funding, and grants for individuals."
+    },
+    {
+      title: "GrantFinder review",
+      url: "/compare/grantfinder",
+      description: "GrantFinder subscriptions start at £1,020 a year. See coverage, free council access, My Funding Central, and when Engrant is a different job."
+    },
+    {
+      title: "Grants Online review",
+      url: "/compare/grants-online",
+      description: "Grants Online is a UK funding news service from £125 + VAT a year. See how it compares with GrantFinder, and when a fitted shortlist is a different job."
     }
   ];
 

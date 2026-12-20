@@ -81,6 +81,18 @@ const DOCS_ITEMS = [
       'Switch between organizations with a dropdown — each with its own profile, funding needs, searches, and pipeline. Built for consultants and multi-program nonprofits.',
     href: '/docs/grant-management-multiple-organizations',
   },
+  {
+    title: 'How to find grant-making trusts on the Charity Commission register',
+    description:
+      'Use the free advanced search to find charities that make grants to organisations, then vet them. Includes Scotland, Northern Ireland, and what the register cannot tell you.',
+    href: '/docs/how-to-find-grant-making-trusts-charity-commission',
+  },
+  {
+    title: 'How to use 360Giving GrantNav to find funders',
+    description:
+      'Search past grants published by UK funders to see who has supported organisations like yours, then check who is open now.',
+    href: '/docs/how-to-use-360giving-grantnav',
+  },
 ];
 
 const DocsIndexPage = () => {

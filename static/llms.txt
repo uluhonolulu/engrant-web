@@ -28,6 +28,16 @@ Founder: Artem Smirnov (https://www.linkedin.com/in/artemsmirnov/)
 - https://engrant.eu/compare/candid-foundation-directory-online/ - Engrant vs Candid FDO
 - https://engrant.eu/compare/fundsforngos/ - Engrant vs fundsforNGOs: non-US comparison anchor
 
+## UK
+
+Engrant is available to UK charities.
+
+- https://engrant.eu/compare/funds-online-alternatives/ - Funds Online alternatives after the Directory of Social Change closure
+- https://engrant.eu/compare/grantfinder/ - GrantFinder review: price, coverage, free council access, and alternatives
+- https://engrant.eu/compare/grants-online/ - Grants Online review: UK funding news pricing and alternatives
+- https://engrant.eu/docs/how-to-find-grant-making-trusts-charity-commission/ - How to find grant-making trusts on the Charity Commission register
+- https://engrant.eu/docs/how-to-use-360giving-grantnav/ - How to use 360Giving GrantNav to find funders
+
 ## Guides
 
 - https://engrant.eu/docs/ - Grant research documentation hub

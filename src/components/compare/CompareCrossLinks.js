@@ -7,6 +7,9 @@ const COMPARE_LINKS = [
   { href: '/compare/candid-foundation-directory-online/', label: 'Candid FDO' },
   { href: '/compare/fundsforngos/', label: 'fundsforNGOs' },
   { href: '/compare/grantx/', label: 'GrantX' },
+  { href: '/compare/funds-online-alternatives/', chip: 'Funds Online alternatives' },
+  { href: '/compare/grantfinder/', chip: 'GrantFinder review' },
+  { href: '/compare/grants-online/', chip: 'Grants Online review' },
 ];
 
 const CompareCrossLinks = ({ currentPath }) => {
@@ -31,7 +34,7 @@ const CompareCrossLinks = ({ currentPath }) => {
               href={link.href}
               className="text-sm px-4 py-2 rounded-full bg-white border border-neutral-200 text-teal-700 hover:border-teal-300 hover:bg-teal-50 transition-colors font-medium"
             >
-              vs {link.label}
+              {link.chip || `vs ${link.label}`}
             </a>
           ))}
         </div>
@@ -41,4 +44,3 @@ const CompareCrossLinks = ({ currentPath }) => {
 };
 
 export default CompareCrossLinks;
-

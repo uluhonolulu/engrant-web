@@ -239,6 +239,18 @@ const HowToFindGrantsForNonprofitsPage = () => {
             <a href="/learn-more#comparisons" className="text-primary-700 hover:text-primary-800 underline">All tool comparisons</a>
             {' '}— Instrumentl, GrantWatch, Candid FDO, and more
           </li>
+          <li>
+            <a href="/docs/how-to-find-grant-making-trusts-charity-commission" className="text-primary-700 hover:text-primary-800 underline">Find grant-making trusts on the Charity Commission register</a>
+            {' '}— free UK funder research
+          </li>
+          <li>
+            <a href="/docs/how-to-use-360giving-grantnav" className="text-primary-700 hover:text-primary-800 underline">Use 360Giving GrantNav</a>
+            {' '}— see who has already funded organisations like yours
+          </li>
+          <li>
+            <a href="/compare/funds-online-alternatives" className="text-primary-700 hover:text-primary-800 underline">Funds Online alternatives</a>
+            {' '}— UK options after the Directory of Social Change closure
+          </li>
         </ul>
       </section>
 

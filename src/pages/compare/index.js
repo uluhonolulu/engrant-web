@@ -47,6 +47,27 @@ const COMPARISONS = [
   },
 ];
 
+const UK_COMPARISONS = [
+  {
+    title: 'Funds Online alternatives',
+    href: '/compare/funds-online-alternatives/',
+    blurb:
+      'DSC has closed. Funds Online still works for existing subscribers, with no end date. Replacements by funder type, with prices.',
+  },
+  {
+    title: 'GrantFinder review',
+    href: '/compare/grantfinder/',
+    blurb:
+      'UK funding database from £1,020 a year. Check free council access, My Funding Central, and when a live-web search is a different job.',
+  },
+  {
+    title: 'Grants Online review',
+    href: '/compare/grants-online/',
+    blurb:
+      'UK funding news from £125 + VAT a year. Cheaper than Engrant. The difference is a digest you read versus a shortlist checked for one organisation.',
+  },
+];
+
 const CompareHubPage = () => {
   return (
     <div className="bg-[#fffbf5] text-neutral-700 min-h-screen w-full">
@@ -55,6 +76,7 @@ const CompareHubPage = () => {
       <main className="w-full">
         <Hero />
         <ComparisonGrid />
+        <UkComparisonGrid />
       </main>
       <Footer />
     </div>
@@ -99,6 +121,51 @@ const Hero = () => {
         </h1>
         <p className="text-xl text-neutral-600 leading-relaxed max-w-2xl mx-auto">
           We compare Engrant to the grant databases and AI platforms nonprofits actually evaluate — pricing, geography, and who each product is built for. No fluff, no invented testimonials.
+        </p>
+      </div>
+    </section>
+  );
+};
+
+const UkComparisonGrid = () => {
+  return (
+    <section className="py-16 bg-[#fffbf5] border-t border-neutral-100">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="text-3xl font-bold text-slate-800 mb-3">UK tools</h2>
+        <p className="text-lg text-neutral-600 mb-8 max-w-3xl">
+          Reviews and alternatives for the UK funding tools charities actually use, including what to do now that the Directory of Social Change has closed.
+        </p>
+        <div className="grid md:grid-cols-2 gap-6">
+          {UK_COMPARISONS.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="group block bg-white hover:bg-teal-50/40 border border-amber-100/80 rounded-2xl p-8 transition-all duration-200 hover:shadow-lg hover:border-teal-200"
+            >
+              <div className="flex items-start justify-between gap-4 mb-4">
+                <h3 className="text-xl font-bold text-slate-800 group-hover:text-teal-700 transition-colors">
+                  {item.title}
+                </h3>
+                <Sparkles className="w-5 h-5 text-amber-500 flex-shrink-0 opacity-80" />
+              </div>
+              <p className="text-neutral-600 leading-relaxed mb-6">{item.blurb}</p>
+              <span className="inline-flex items-center text-teal-700 font-semibold group-hover:translate-x-1 transition-transform">
+                Read comparison
+                <ArrowRight className="w-5 h-5 ml-2" />
+              </span>
+            </a>
+          ))}
+        </div>
+        <p className="text-neutral-600 mt-8">
+          Free research guides:{' '}
+          <a href="/docs/how-to-find-grant-making-trusts-charity-commission/" className="text-teal-700 underline">
+            Charity Commission register
+          </a>
+          {' '}and{' '}
+          <a href="/docs/how-to-use-360giving-grantnav/" className="text-teal-700 underline">
+            360Giving GrantNav
+          </a>
+          .
         </p>
       </div>
     </section>
@@ -159,10 +226,10 @@ const BREADCRUMB_SCHEMA = {
 export const Head = () => {
   return (
     <>
-      <title>Grant Tool Comparisons (2026) | Engrant vs Instrumentl, GrantX & More</title>
+      <title>Grant Tool Comparisons (2026) | Engrant</title>
       <meta
         name="description"
-        content="Compare Engrant with Instrumentl, GrantWatch, GrantStation, Candid FDO, fundsforNGOs, and GrantX. Pricing, features, and honest fit guidance for nonprofits."
+        content="Compare Engrant with Instrumentl, GrantWatch, Candid, GrantX, GrantFinder and Grants Online, plus Funds Online alternatives."
       />
       <meta name="dateModified" content={LAST_REVIEWED} />
       <link rel="canonical" href="https://engrant.eu/compare/" />
