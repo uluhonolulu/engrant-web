@@ -27,3 +27,6 @@ export const PRICE_VALID_UNTIL = '2027-12-31';
 export const CTA_LABEL = 'Encontrar mis convocatorias';
 
 export const TRIAL_MICRO = 'Prueba gratis de 14 días • Sin tarjeta de crédito';
+
+export const HERO_START_REASON =
+  'Empieza hoy con el sitio web de la organización. La primera búsqueda mira más allá de cualquier base de datos.';

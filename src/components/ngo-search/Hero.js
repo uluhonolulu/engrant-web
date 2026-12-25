@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Compass, Globe, CheckCircle, Calendar, PenTool } from 'lucide-react';
 import engrantCondensed from '../../images/Engrant-condensed.png';
+import { HERO_START_REASON } from '../../constants/positioning';
 import { buildAppHref } from '../../utils/appLink';
 
 // RULE: Always import images using ES6 imports (import imageName from 'path/to/image.png')
@@ -81,6 +82,9 @@ const Hero = () => {
             </div>
             
             <div id="hero-cta" className="mb-8">
+              <p className="text-base text-neutral-700 mb-4 leading-relaxed">
+                {HERO_START_REASON}
+              </p>
               <form
                 onSubmit={handleSubmit}
                 className="flex flex-col sm:flex-row gap-3"

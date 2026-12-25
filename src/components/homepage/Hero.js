@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Compass, Globe, ShieldCheck } from 'lucide-react';
 import engrantCondensed from '../../images/Engrant-condensed.png';
-import { CTA_LABEL, TRIAL_MICRO } from '../../constants/positioning';
+import { CTA_LABEL, HERO_START_REASON, TRIAL_MICRO } from '../../constants/positioning';
 import { buildAppHref } from '../../utils/appLink';
 
 const Hero = () => {
@@ -56,6 +56,9 @@ const Hero = () => {
             </div>
 
             <div id="hero-cta" className="mb-8">
+              <p className="text-base text-neutral-700 mb-4 leading-relaxed">
+                {HERO_START_REASON}
+              </p>
               <form
                 onSubmit={handleSubmit}
                 className="flex flex-col sm:flex-row gap-3"

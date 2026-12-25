@@ -29,3 +29,6 @@ export const PRICE_VALID_UNTIL = '2027-12-31';
 export const CTA_LABEL = 'Find my grants';
 
 export const TRIAL_MICRO = '14-day free trial • No credit card required';
+
+export const HERO_START_REASON =
+  "Start today with the organization's website. The first search looks past any one database.";
