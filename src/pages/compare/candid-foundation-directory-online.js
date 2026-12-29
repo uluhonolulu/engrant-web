@@ -21,7 +21,6 @@ import {
   PRICE_ANNUAL_TOTAL,
   PRICE_MONTHLY,
 } from '../../constants/positioning';
-import { buildAnnualOffer, buildMonthlyOffer, buildProductSchema } from '../../utils/siteSchema';
 import {
   LAST_REVIEWED,
   buildBreadcrumbSchema,
@@ -1224,12 +1223,6 @@ export const Head = () => {
     '/compare/candid-foundation-directory-online/'
   );
 
-  const productSchema = buildProductSchema({
-    name: 'Engrant',
-    description: 'AI-powered grant discovery platform for nonprofits. A discovery-focused alternative to Candid Foundation Directory.',
-    offers: [buildMonthlyOffer(), buildAnnualOffer()],
-  });
-
   const comparisonSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -1276,9 +1269,6 @@ export const Head = () => {
       />
       <script type="application/ld+json">
         {JSON.stringify(faqSchema)}
-      </script>
-      <script type="application/ld+json">
-        {JSON.stringify(productSchema)}
       </script>
       <script type="application/ld+json">
         {JSON.stringify(comparisonSchema)}

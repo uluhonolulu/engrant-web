@@ -26,7 +26,6 @@ import {
   UK_LAST_REVIEWED,
   UK_LAST_REVIEWED_LABEL,
 } from '../../constants/ukPricing';
-import { buildAnnualOffer, buildMonthlyOffer, buildProductSchema } from '../../utils/siteSchema';
 import { buildBreadcrumbSchema, buildFaqSchema } from '../../utils/comparePageSchema';
 
 const PAGE_PATH = '/compare/funds-online-alternatives/';
@@ -505,10 +504,6 @@ export default FundsOnlineAlternativesPage;
 export const Head = () => {
   const faqSchema = buildFaqSchema(FAQS);
   const breadcrumbSchema = buildBreadcrumbSchema('Funds Online alternatives', PAGE_PATH);
-  const productSchema = buildProductSchema({
-    description: 'AI grant research for charities and consultants, including UK organisations looking beyond UK funder databases.',
-    offers: [buildMonthlyOffer(), buildAnnualOffer()],
-  });
   const pageSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -536,7 +531,6 @@ export const Head = () => {
       <link rel="canonical" href={CANONICAL_URL} />
       <OgTwitterMeta title={PAGE_TITLE} description={PAGE_DESCRIPTION} url={CANONICAL_URL} />
       <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-      <script type="application/ld+json">{JSON.stringify(productSchema)}</script>
       <script type="application/ld+json">{JSON.stringify(pageSchema)}</script>
       <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
     </>

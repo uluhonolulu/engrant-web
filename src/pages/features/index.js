@@ -1,6 +1,11 @@
 import React from 'react';
 import { OgTwitterMeta } from '../../utils/seoMeta';
 import {
+  buildAnnualOffer,
+  buildMonthlyOffer,
+  buildSoftwareApplicationSchema,
+} from '../../utils/siteSchema';
+import {
   AUDIENCE,
   GEOGRAPHY,
   MECHANISM,
@@ -128,18 +133,9 @@ export const Head = () => {
   const pageDescription = ONE_LINE_DEFINITION;
   const canonicalUrl = 'https://engrant.eu/features/';
 
-  const softwareSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: 'Engrant',
-    applicationCategory: 'BusinessApplication',
-    operatingSystem: 'Web',
+  const softwareSchema = buildSoftwareApplicationSchema({
     description: ONE_LINE_DEFINITION,
-    offers: {
-      '@type': 'Offer',
-      price: String(PRICE_MONTHLY),
-      priceCurrency: 'USD',
-    },
+    offers: [buildMonthlyOffer(), buildAnnualOffer()],
     featureList: [
       'Live-web grant discovery with parallel AI agents',
       'Grant calendar integration',
@@ -148,7 +144,7 @@ export const Head = () => {
       'Monthly funder email updates',
       'Pipeline export',
     ],
-  };
+  });
 
   return (
     <>

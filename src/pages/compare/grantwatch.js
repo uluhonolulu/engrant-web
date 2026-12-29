@@ -21,7 +21,6 @@ import {
   PRICE_ANNUAL_TOTAL,
   PRICE_MONTHLY,
 } from '../../constants/positioning';
-import { buildAnnualOffer, buildMonthlyOffer, buildProductSchema } from '../../utils/siteSchema';
 import {
   LAST_REVIEWED,
   buildBreadcrumbSchema,
@@ -1184,11 +1183,6 @@ export const Head = () => {
     '/compare/grantwatch/'
   );
 
-  const productSchema = buildProductSchema({
-    description: 'AI-powered grant discovery platform for nonprofits. Searches the live web for funders not in any database.',
-    offers: [buildMonthlyOffer(), buildAnnualOffer()],
-  });
-
   return (
     <>
       <title>GrantWatch Alternative for Nonprofits | Engrant vs GrantWatch Comparison</title>
@@ -1209,9 +1203,6 @@ export const Head = () => {
       />
       <script type="application/ld+json">
         {JSON.stringify(faqSchema)}
-      </script>
-      <script type="application/ld+json">
-        {JSON.stringify(productSchema)}
       </script>
       <script type="application/ld+json">
         {JSON.stringify(breadcrumbSchema)}

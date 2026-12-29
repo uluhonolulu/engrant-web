@@ -15,7 +15,7 @@ import {
 import {
   buildAnnualOffer,
   buildMonthlyOffer,
-  buildProductSchema,
+  buildSoftwareApplicationSchema,
 } from '../utils/siteSchema';
 import { buildFaqSchema, OgTwitterMeta } from '../utils/seoMeta';
 import AppLink from '../components/AppLink';
@@ -171,7 +171,7 @@ export const Head = () => {
   const pageDescription = `Engrant costs $${PRICE_MONTHLY}/month or $${PRICE_ANNUAL_PER_MONTH}/month billed annually ($${PRICE_ANNUAL_TOTAL}/year). Unlimited grant searches and organization profiles. 14-day free trial.`;
   const canonicalUrl = 'https://engrant.eu/pricing/';
 
-  const productSchema = buildProductSchema({
+  const softwareSchema = buildSoftwareApplicationSchema({
     description: pageDescription,
     offers: [buildMonthlyOffer(), buildAnnualOffer()],
   });
@@ -183,7 +183,7 @@ export const Head = () => {
       <link rel="canonical" href={canonicalUrl} />
       <OgTwitterMeta title={pageTitle} description={pageDescription} url={canonicalUrl} />
       <script type="application/ld+json">{JSON.stringify(buildFaqSchema(PRICING_FAQ))}</script>
-      <script type="application/ld+json">{JSON.stringify(productSchema)}</script>
+      <script type="application/ld+json">{JSON.stringify(softwareSchema)}</script>
     </>
   );
 };

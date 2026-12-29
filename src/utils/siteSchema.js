@@ -49,22 +49,29 @@ const webSiteSchema = {
   },
 };
 
-const buildProductSchema = ({
-  name = 'Engrant Grant Research Pro',
+const buildSoftwareApplicationSchema = ({
+  name = 'Engrant',
   description,
   offers,
-}) => ({
-  '@context': 'https://schema.org',
-  '@type': 'Product',
-  name,
-  description,
-  brand: {
-    '@type': 'Organization',
-    name: 'Engrant',
-    url: SITE_URL,
-  },
-  offers,
-});
+  featureList,
+} = {}) => {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    description,
+    url: `${SITE_URL}/`,
+    offers,
+  };
+
+  if (featureList) {
+    schema.featureList = featureList;
+  }
+
+  return schema;
+};
 
 const buildMonthlyOffer = () => ({
   '@type': 'Offer',
@@ -90,7 +97,7 @@ module.exports = {
   SITE_URL,
   organizationSchema,
   webSiteSchema,
-  buildProductSchema,
+  buildSoftwareApplicationSchema,
   buildMonthlyOffer,
   buildAnnualOffer,
   PRICE_VALID_UNTIL,

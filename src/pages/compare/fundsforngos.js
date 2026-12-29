@@ -15,9 +15,7 @@ import {
   PRICE_ANNUAL_PER_MONTH,
   PRICE_ANNUAL_TOTAL,
   PRICE_MONTHLY,
-  PRICE_VALID_UNTIL,
 } from '../../constants/positioning';
-import { buildAnnualOffer, buildMonthlyOffer, buildProductSchema } from '../../utils/siteSchema';
 import { OgTwitterMeta } from '../../utils/seoMeta';
 import LoomVideo from '../../components/ngo-search/LoomVideo';
 import LastReviewed from '../../components/compare/LastReviewed';
@@ -1157,11 +1155,6 @@ export const Head = () => {
     '/compare/fundsforngos/'
   );
 
-  const productSchema = buildProductSchema({
-    description: 'AI-powered grant discovery for NGOs worldwide. Live-web search with org-specific pre-evaluation.',
-    offers: [buildMonthlyOffer(), buildAnnualOffer()],
-  });
-
   return (
     <>
       <title>fundsforNGOs Alternative | Engrant vs fundsforNGOs (2026)</title>
@@ -1182,9 +1175,6 @@ export const Head = () => {
       />
       <script type="application/ld+json">
         {JSON.stringify(faqSchema)}
-      </script>
-      <script type="application/ld+json">
-        {JSON.stringify(productSchema)}
       </script>
       <script type="application/ld+json">
         {JSON.stringify(breadcrumbSchema)}
