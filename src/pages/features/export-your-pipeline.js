@@ -16,13 +16,13 @@ const ExportYourPipelinePage = () => {
               <img src={logo} alt="EnGrant Logo" className="h-11 w-auto rounded-lg align-middle" />
             </a>
             <nav className="hidden md:flex items-center space-x-10">
-              <a href="/features" className="text-neutral-600 hover:text-primary-700 transition-colors duration-200 font-medium">
+              <a href="/features/" className="text-neutral-600 hover:text-primary-700 transition-colors duration-200 font-medium">
                 Features
               </a>
-              <a href="/pricing" className="text-neutral-600 hover:text-primary-700 transition-colors duration-200 font-medium">
+              <a href="/pricing/" className="text-neutral-600 hover:text-primary-700 transition-colors duration-200 font-medium">
                 Pricing
               </a>
-              <a href="/learn-more" className="text-neutral-600 hover:text-primary-700 transition-colors duration-200 font-medium">
+              <a href="/learn-more/" className="text-neutral-600 hover:text-primary-700 transition-colors duration-200 font-medium">
                 Learn More
               </a>
             </nav>

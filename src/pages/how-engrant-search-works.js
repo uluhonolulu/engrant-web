@@ -493,7 +493,7 @@ const FAQ = () => {
           <p className="text-neutral-700 mb-4">
             Once you have your shortlist, Engrant can help you write tailored grant proposals for each opportunity — researched and drafted to match each funder's specific priorities.
           </p>
-          <a href="/writing-winning-proposal" className="inline-flex items-center text-teal-700 hover:text-teal-800 font-semibold">
+          <a href="/writing-winning-proposal/" className="inline-flex items-center text-teal-700 hover:text-teal-800 font-semibold">
             Read the grant writing guide
             <ArrowRight className="w-5 h-5 ml-2" />
           </a>

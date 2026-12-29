@@ -398,7 +398,7 @@ const Conclusion = () => {
             <p className="text-neutral-700 leading-relaxed mb-3">
               After building your shortlist, you can export your full pipeline data or generate a polished funding strategy report for leadership and clients.
             </p>
-            <a href="/features/export-your-pipeline" className="inline-flex items-center text-teal-700 hover:text-teal-800 font-semibold">
+            <a href="/features/export-your-pipeline/" className="inline-flex items-center text-teal-700 hover:text-teal-800 font-semibold">
               Explore export and report features
               <ArrowRight className="w-5 h-5 ml-2" />
             </a>
@@ -409,7 +409,7 @@ const Conclusion = () => {
             <p className="text-neutral-700 leading-relaxed mb-3">
               Before you write a proposal, you need the right shortlist. Learn how Engrant's parallel AI agents surface 3–5× more funding opportunities than a single search — including lateral funders most nonprofits never find.
             </p>
-            <a href="/how-engrant-search-works" className="inline-flex items-center text-teal-700 hover:text-teal-800 font-semibold">
+            <a href="/how-engrant-search-works/" className="inline-flex items-center text-teal-700 hover:text-teal-800 font-semibold">
               How Engrant grant search works
               <ArrowRight className="w-5 h-5 ml-2" />
             </a>

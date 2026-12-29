@@ -1,12 +1,21 @@
 {
+  "trailingSlash": "auto",
   "routes": [
+    {
+      "route": "/",
+      "rewrite": "/index.html"
+    },
+    {
+      "route": "/index.html",
+      "redirect": "/",
+      "statusCode": 301
+    },
     {
       "route": "/api/*"
     }
   ],
   "navigationFallback": {
-    "rewrite": "/404.html",
-    "statusCode": 404
+    "rewrite": "/404.html"
   },
   "responseOverrides": {
     "404": {

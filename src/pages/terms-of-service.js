@@ -50,7 +50,7 @@ const TermsOfServicePage = () => {
             <h2 className="text-2xl font-semibold text-neutral-800 mt-8">5. Your Content and Data</h2>
             <p>
               You retain ownership of information you submit to Engrant (organization profiles, project descriptions, notes, and similar inputs). You grant us a limited license to process that content solely to operate and improve the Service. Our handling of personal data is described in our{' '}
-              <Link to="/privacy-policy" className="text-primary-600 hover:text-primary-700 underline">
+              <Link to="/privacy-policy/" className="text-primary-600 hover:text-primary-700 underline">
                 Privacy Policy
               </Link>
               .

@@ -206,11 +206,11 @@ const HowToResearchGrantFunderPage = () => {
         </p>
         <ul className="space-y-2 text-neutral-700 leading-relaxed list-disc list-inside">
           <li>
-            <a href="/docs/how-to-find-grant-making-trusts-charity-commission" className="text-primary-700 hover:text-primary-800 underline">Charity Commission register</a>
+            <a href="/docs/how-to-find-grant-making-trusts-charity-commission/" className="text-primary-700 hover:text-primary-800 underline">Charity Commission register</a>
             {' '}— find and vet grant-making charities in England and Wales
           </li>
           <li>
-            <a href="/docs/how-to-use-360giving-grantnav" className="text-primary-700 hover:text-primary-800 underline">360Giving GrantNav</a>
+            <a href="/docs/how-to-use-360giving-grantnav/" className="text-primary-700 hover:text-primary-800 underline">360Giving GrantNav</a>
             {' '}— see grants a funder has already published
           </li>
         </ul>

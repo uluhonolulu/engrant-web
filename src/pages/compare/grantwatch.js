@@ -1149,7 +1149,7 @@ const FinalCTA = () => {
             </svg>
           </AppLink>
           <a 
-            href="/pricing"
+            href="/pricing/"
             className="text-white hover:text-amber-200 font-medium text-lg">
             See pricing details
           </a>
